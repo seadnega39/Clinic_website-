@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethiopharma - Pharmacy Management System</title>
+  <style>
+    /* ---------- Reset & Base ---------- */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f4c75 0%, #1b262c 100%);
+      color: #333;
+      padding: 1rem;
+    }
+
+    /* ---------- Card Container ---------- */
+    .card {
+      display: flex;
+      max-width: 900px;
+      width: 100%;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, .35);
+    }
+
+    /* ---------- Left Panel (Features) ---------- */
+    .card__left {
+      flex: 1;
+      background: linear-gradient(160deg, #00b4d8 0%, #0077b6 100%);
+      color: #fff;
+      padding: 3rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .card__left h1 {
+      font-size: 1.75rem;
+      margin-bottom: .5rem;
+    }
+
+    .card__left .tagline {
+      font-size: .95rem;
+      opacity: .85;
+      margin-bottom: 2rem;
+    }
+
+    .features {
+      list-style: none;
+    }
+
+    .features li {
+      position: relative;
+      padding-left: 1.6rem;
+      margin-bottom: 1rem;
+      font-size: .95rem;
+      line-height: 1.4;
+    }
+
+    .features li::before {
+      content: "\2714";
+      position: absolute;
+      left: 0;
+      color: #bbe1fa;
+      font-weight: bold;
+    }
+
+    /* ---------- Right Panel (Login) ---------- */
+    .card__right {
+      flex: 1;
+      padding: 3rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .card__right h2 {
+      font-size: 1.5rem;
+      margin-bottom: .25rem;
+      color: #0077b6;
+    }
+
+    .card__right .subtitle {
+      font-size: .85rem;
+      color: #777;
+      margin-bottom: 1.75rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: .85rem;
+      font-weight: 600;
+      margin-bottom: .35rem;
+      color: #444;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: .7rem .85rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: .95rem;
+      transition: border-color .2s;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: #00b4d8;
+      box-shadow: 0 0 0 3px rgba(0, 180, 216, .15);
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: .75rem;
+      background: linear-gradient(135deg, #00b4d8, #0077b6);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity .2s;
+    }
+
+    .btn-login:hover {
+      opacity: .9;
+    }
+
+    .footer-text {
+      text-align: center;
+      font-size: .8rem;
+      color: #999;
+      margin-top: 1.5rem;
+    }
+
+    .footer-text a {
+      color: #0077b6;
+      text-decoration: none;
+    }
+
+    .footer-text a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 700px) {
+      .card {
+        flex-direction: column;
+      }
+
+      .card__left, .card__right {
+        padding: 2rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Left: Feature highlights -->
+    <div class="card__left">
+      <h1>Ethiopharma</h1>
+      <p class="tagline">Your trusted pharmacy management solution</p>
+
+      <ul class="features">
+        <li>Real-time medicine inventory tracking</li>
+        <li>Add, edit &amp; remove medicines instantly</li>
+        <li>Expiry date monitoring &amp; alerts</li>
+        <li>Responsive dashboard for any device</li>
+        <li>Secure role-based access control</li>
+        <li>Fast search &amp; filtering of stock</li>
+      </ul>
+    </div>
+
+    <!-- Right: Login form -->
+    <div class="card__right">
+      <h2>Sign In</h2>
+      <p class="subtitle">Access the pharmacy dashboard</p>
+
+      <form action="pharmacy/index.php" method="get">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required />
+        </div>
+
+        <button type="submit" class="btn-login">Log In</button>
+      </form>
+
+      <p class="footer-text">
+        Don't have an account? <a href="#">Contact Admin</a>
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
