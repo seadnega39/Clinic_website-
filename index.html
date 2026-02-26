@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethiopharma Pharmacy Management System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f4c75, #3282b8);
+        }
+
+        /* Main Card */
+        .container {
+            width: 900px;
+            max-width: 95%;
+            display: flex;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        /* Left Side */
+        .left {
+            flex: 1;
+            background: linear-gradient(135deg, #0f4c75, #1b6ca8);
+            color: white;
+            padding: 40px;
+        }
+
+        .left h1 {
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        .left p {
+            font-size: 14px;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        .features {
+            list-style: none;
+        }
+
+        .features li {
+            margin: 12px 0;
+        }
+
+        /* Right Side */
+        .right {
+            flex: 1;
+            background: white;
+            padding: 40px;
+        }
+
+        .right h2 {
+            margin-bottom: 10px;
+            color: #0f4c75;
+        }
+
+        .form-group {
+            margin: 20px 0;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #0f4c75;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #1b6ca8;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: gray;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="left">
+            <h1>Ethiopharma Pharmacy Management System</h1>
+            <p>Advanced pharmacy management solution for modern healthcare facilities.</p>
+
+            <ul class="features">
+                <li>&#10004; Real-time Inventory Tracking</li>
+                <li>&#10004; Intelligent Expiry Management</li>
+                <li>&#10004; Multi-location Stock Control</li>
+                <li>&#10004; Automated Reorder Alerts</li>
+                <li>&#10004; Comprehensive Analytics</li>
+            </ul>
+        </div>
+
+        <div class="right">
+            <h2>Welcome Back</h2>
+            <p>Please sign in to access your pharmacy dashboard</p>
+
+            <form>
+                <div class="form-group">
+                    <input type="text" placeholder="Username" />
+                </div>
+
+                <div class="form-group">
+                    <input type="password" placeholder="Password" />
+                </div>
+
+                <button type="submit">Login &rarr;</button>
+            </form>
+
+            <div class="footer">
+                &copy; 2026 Ethiopharma Systems. All rights reserved.
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
