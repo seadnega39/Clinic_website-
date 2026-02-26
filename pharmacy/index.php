@@ -76,9 +76,11 @@ $medicines = $stmt->fetchAll();
                 <td><?php echo $med['expiry_date'] ? htmlspecialchars($med['expiry_date']) : '—'; ?></td>
                 <td class="actions">
                   <a href="edit.php?id=<?php echo $med['id']; ?>" class="btn btn-warning btn-sm">Edit</a>
-                  <a href="delete.php?id=<?php echo $med['id']; ?>"
-                     class="btn btn-danger btn-sm"
-                     onclick="return confirm('Delete this medicine?');">Delete</a>
+                  <form method="post" action="delete.php" style="display:inline;"
+                        onsubmit="return confirm('Delete this medicine?');">
+                    <input type="hidden" name="id" value="<?php echo $med['id']; ?>" />
+                    <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                  </form>
                 </td>
               </tr>
             <?php endforeach; ?>
